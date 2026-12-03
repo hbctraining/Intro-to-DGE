@@ -171,6 +171,8 @@ Suppose we have sample names matching in the counts matrix and metadata file, bu
 
 *** 
 
+Try the exercise above first. For a step-by-step example and help with missing, extra, or duplicate sample names, see the optional [sample-matching troubleshooting guide](sample_matching_troubleshooting.md).
+
 ### 2. Create DESEq2 object
 
 Bioconductor software packages often define and use a custom class within R for storing data (input data, intermediate data and also results). These custom data structures are similar to `lists` in that they can contain multiple different data types/structures. But unlike lists, they have pre-specified **data slots**, which hold specific types/classes of data. The data stored in these pre-specified slots can be accessed by using specific package-defined functions.
